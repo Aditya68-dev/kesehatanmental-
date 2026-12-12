@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #fcf8ef;
+    --ink-navy: #1f3b6e;
+    --ink-muted: #39517a;
+    --brand-blue: #2e579d;
+    --brand-blue-hover: #244682;
+    --card-blue: #e8effb;
+    --card-cream: #fdf2d4;
+    --accent-yellow: #fcd15a;
+    --accent-yellow-deep: #f5ba38;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-cream);
+    color: var(--ink-navy);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: "Fredoka", "Plus Jakarta Sans", sans-serif;
+}
+
+.shadow-berani {
+  box-shadow:
+    0 6px 22px -4px rgba(31, 59, 110, 0.07),
+    0 2px 6px -1px rgba(31, 59, 110, 0.04);
+}
+
+.shadow-berani-hover {
+  box-shadow:
+    0 12px 28px -6px rgba(31, 59, 110, 0.11),
+    0 4px 10px -2px rgba(31, 59, 110, 0.05);
+}
+
+.shadow-nav-top {
+  box-shadow: 0 -4px 20px rgba(31, 59, 110, 0.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
